@@ -1,0 +1,38 @@
+# Local state and conversations
+/zhiji/state/
+/知识库/
+/使用指南.txt
+/桌宠接入说明.txt
+*.sqlite*
+*.db
+*.log
+*.jsonl
+*.lnk
+.env*
+**/mcp-config.json
+*.pem
+*.key
+# Local runtimes, weights, attachments
+/models/
+/runtime/
+/rag/vendor/
+/rag/bge/
+/lora/
+/LMStudio/
+/uploads/
+*.gguf
+*.safetensors
+*.onnx
+*.pt
+*.pth
+*.exe
+*.dll
+*.zip
+# Tooling
+__pycache__/
+*.py[cod]
+.venv/
+.tmp/
+.pytest_cache/
+.vscode/
+.idea/
